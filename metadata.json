@@ -1,0 +1,6 @@
+{
+  "name": "AI/ML Heavy Rainfall & Inundation Prediction System",
+  "description": "Integrated AI/ML-based heavy rainfall early warning, weather intelligence, and flood inundation prediction platform combining satellite, radar, NWP models, and IoT station networks.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
